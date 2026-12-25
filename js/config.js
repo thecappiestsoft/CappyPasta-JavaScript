@@ -1,4 +1,4 @@
-/* ===== KapiPasta - JavaScript: ustawienia aplikacji (reszta kodu jest wspólna dla kursów stron WWW) ===== */
+/* ===== CappyPasta - JavaScript: ustawienia aplikacji (reszta kodu jest wspólna dla kursów stron WWW) ===== */
 window.APPCFG = {
   app: 'kapijs', ls: 'kapijs-v1', lst: 'kapijs-teacher-v1', pfx: 'KAPIJS1', short: 'JS',
   courses: {

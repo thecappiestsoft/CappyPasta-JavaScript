@@ -1,4 +1,4 @@
-/* ===== KapiPasta - JavaScript: teksty tej aplikacji (przygody, wstęp, wskazówki) ===== */
+/* ===== CappyPasta - JavaScript: teksty tej aplikacji (przygody, wstęp, wskazówki) ===== */
 Object.assign(WORDS, {
   detektyw: { pl: { ch: 'Sprawa', les: 'Trop', lv: ['Lupa', 'Praktykant', 'Tropiciel', 'Śledczy', 'Detektyw', 'Inspektor', 'Mistrz dedukcji', 'Komisarz', 'Legenda Scotland Yardu', 'Złota Lupa JS'] },
               en: { ch: 'Case', les: 'Clue', lv: ['Magnifier', 'Trainee', 'Tracker', 'Investigator', 'Detective', 'Inspector', 'Master of deduction', 'Commissioner', 'Scotland Yard legend', 'Golden Magnifier of JS'] } },
@@ -14,7 +14,7 @@ Object.assign(UI.pl, {
   th_detektyw: 'Detektyw', th_detektywd: 'Biuro detektywistyczne Kapi – poszlaki, przesłuchania, szyfry i kartoteki podejrzanych',
   th_dziennikarz: 'Dziennikarz', th_dziennikarzd: 'Redakcja „Kapi Express” – artykuły, liczniki znaków, ankiety czytelników i serwis newsów',
   th_lesnik: 'Leśnik', th_lesnikd: 'Leśnictwo Kapi – inwentaryzacja drzew, tropy zwierząt, pogoda i dziennik patrolu',
-  badCode: 'To nie jest poprawny plik postępu KapiPasta - JavaScript albo został zmieniony.',
+  badCode: 'To nie jest poprawny plik postępu CappyPasta - JavaScript albo został zmieniony.',
   sandboxD: 'Własne skrypty JavaScript ze stroną HTML i CSS',
   tips: ['Zmienne deklaruj przez let i const – nie przez var.', 'Porównuj przez === (bez zamiany typów).', 'console.log() to najlepszy przyjaciel przy szukaniu błędu.', 'Wartości z pól formularza są napisami – zamień je na liczby: Number(…).', 'document.querySelector() zwraca pierwszy pasujący element albo null.', 'Zdarzenia podpinaj przez addEventListener.', 'W formularzu wywołaj e.preventDefault(), żeby strona się nie przeładowała.', 'Tablice mają length, a indeksy liczymy od 0.', 'localStorage przechowuje tylko napisy – obiekty zapisuj przez JSON.stringify.', 'Czytaj komunikat błędu w konsoli – podaje plik i numer linii.'],
 });
@@ -25,7 +25,7 @@ Object.assign(UI.en, {
   th_detektyw: 'Detective', th_detektywd: 'Kapi’s detective agency – clues, interviews, ciphers and suspect files',
   th_dziennikarz: 'Journalist', th_dziennikarzd: 'The “Kapi Express” newsroom – articles, character counters, reader polls and a news feed',
   th_lesnik: 'Forester', th_lesnikd: 'Kapi’s forest district – tree inventory, animal tracks, weather and a patrol log',
-  badCode: 'This is not a valid KapiPasta - JavaScript progress file or it has been changed.',
+  badCode: 'This is not a valid CappyPasta - JavaScript progress file or it has been changed.',
   sandboxD: 'Your own JavaScript with an HTML page and CSS',
   tips: ['Declare variables with let and const – not var.', 'Compare with === (no type conversion).', 'console.log() is your best friend when hunting bugs.', 'Form field values are strings – convert them: Number(…).', 'document.querySelector() returns the first match or null.', 'Attach events with addEventListener.', 'In a form call e.preventDefault() so the page does not reload.', 'Arrays have length and indexes start at 0.', 'localStorage keeps strings only – save objects with JSON.stringify.', 'Read the error in the console – it shows the file and line number.'],
 });
