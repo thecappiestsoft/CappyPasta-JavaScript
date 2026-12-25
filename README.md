@@ -1,6 +1,6 @@
 # CappyPasta - JavaScript
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – JavaScript na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-javascript/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – JavaScript na CappySoft.pl](https://cappysoft.pl/2026/12/11/cappypasta-javascript/)
 
 Kurs JavaScriptu z kapibarą Kapi: od pierwszego `console.log` do skryptu z arkusza egzaminacyjnego. Skrypty uczniów działają w przeglądarce, w prawdziwym silniku Chrome/Firefox/Edge. Obok kodu jest podgląd strony i konsola, która pokazuje to samo co konsola w Chrome.
 
