@@ -1,7 +1,7 @@
 {
   "name": "cappypasta-javascript",
   "productName": "CappyPasta-JavaScript",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "JavaScript w przeglądarce: zmienne, pętle, funkcje, DOM, zdarzenia i formularze. 15 działów i ponad 470 zadań pod INF.03. Za darmo, bez logowania.",
   "main": "main.js",
